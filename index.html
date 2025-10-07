@@ -406,6 +406,9 @@
             justify-content: space-between;
             align-items: center;
         }
+        #foot1:hover{
+            text-decoration: underline;
+        }
 
         .footer-links {
             display: flex;
@@ -437,6 +440,9 @@
                 gap: 20px;
                 text-align: center;
             }
+            html{
+                scroll-behavior: smooth;
+            }
         }
     </style>
 </head>
@@ -454,6 +460,8 @@
                         <li><a href="#">Calendar</a></li>
                         <li><a href="#">Analytics</a></li>
                         <li><a href="#">Settings</a></li>
+                        <li><a href="#About">About</a></li>
+                        
                     </ul>
                 </nav>
             </div>
@@ -579,16 +587,16 @@
 
     <footer>
         <div class="container">
-            <div class="footer-content">
+            <div class="footer-content" id="About">
                 <div class="logo">
                     <i class="fas fa-fire"></i>
                     <span>HabitTracker</span>
                 </div>
                 <div class="footer-links">
-                    <a href="#">About</a>
-                    <a href="#">Privacy</a>
-                    <a href="#">Terms</a>
-                    <a href="#">Contact</a>
+                    <a href="#" id="foot1">About</a>
+                    <a href="#" id="foot1">Privacy</a>
+                    <a href="#" id="foot1">Terms</a>
+                    <a href="#" id="foot1">Contact</a>
                 </div>
             </div>
         </div>
